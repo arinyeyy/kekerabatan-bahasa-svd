@@ -1,21 +1,9 @@
-"""
-buat_subset.py
-Membuat potongan data ASJP berisi hanya bahasa dan konsep yang dipakai.
-
-Sebelum menjalankan, taruh tiga file dari folder cldf/ data ASJP lengkap
-(languages.csv, forms.csv, parameters.csv) langsung di folder data_lengkap/.
-
-Cara menjalankan (dari folder utama repo):
-    python buat_subset.py
-"""
 from pathlib import Path
-
 import pandas as pd
-
 from src.config import SELECTED_LANGUAGES
 
-SUMBER = Path("data_asli")           # berisi 3 file CSV data lengkap
-TUJUAN = Path("data/asjp/cldf")         # subset yang di-upload ke GitHub
+SUMBER = Path("data_asli")           # berisi 3 file CSV data asli
+TUJUAN = Path("data/asjp/cldf")         # subset yang digunakan analisis
 TUJUAN.mkdir(parents=True, exist_ok=True)
 
 # Semua ID bahasa dari config.py, digabung jadi satu list
