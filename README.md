@@ -13,12 +13,13 @@ pip install -r requirements.txt
 python main.py
 ```
 
-Hasil (grafik, CSV, dan ringkasan angka) tersimpan di folder `output/`.
-
 ## Sumber data
 
 Wichmann, S., Holman, E. W., Brown, C. H., Dryer, M. S., & Ran, Q. (eds.). 2025.
 *The ASJP Database* (versi 21). https://github.com/lexibank/asjp (CC-BY-4.0).
 
-Folder `data/` hanya berisi potongan data untuk 98 bahasa dan 40 konsep yang
-dipakai. Klasifikasi bahasa dari Glottolog (https://glottolog.org).
+- `data_asli/` berisi data asli ASJP (languages, forms, parameters) tanpa perubahan.
+- `data/` berisi hasil filter untuk 98 bahasa dan 40 konsep yang dipakai,
+  dibuat dengan `nama_script_kamu.py`.
+
+Klasifikasi bahasa dari Glottolog (https://glottolog.org).
