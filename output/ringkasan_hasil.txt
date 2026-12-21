@@ -1,0 +1,58 @@
+[1] Membaca data ASJP ...
+    Folder data      : data\asjp\cldf
+    Konsep inti      : 40
+    Bahasa dipilih   : 98
+
+[2] Membentuk daftar kata ...
+    Kata serapan     : 27 (dibuang)
+    Konsep per bahasa: min 26, median 35, maks 40
+
+[3] Menghitung matriks jarak (LDN) ...
+    Ukuran matriks   : 98 x 98
+    Waktu            : 2.1 detik
+    Konsep bersama minimum antar pasangan: 19
+    Pasangan termirip: Mandar - Toraja-Sa'dan (0.115)
+    Pasangan terjauh : Madurese - Sentani (0.974)
+
+[4] Classical MDS dengan SVD ...
+    Selisih nilai eigen SVD vs eigh : 3.55e-15 (harus ~0)
+    5 nilai eigen terbesar          : [3.6306, 1.8554, 1.0599, 0.9481, 0.8727]
+    Nilai eigen positif / negatif   : 82 / 16
+    Porsi massa nilai eigen negatif : 2.0%
+    Variansi ditangkap 2 dimensi    : 19.1% (dim1 12.6%, dim2 6.5%)
+    Korelasi jarak asli vs jarak peta 2D: 0.592
+
+[5] Validasi ...
+    Spearman (kedalaman silsilah vs jarak): -0.825 (negatif = sesuai harapan)
+    Rata-rata jarak per kedalaman bersama:
+      kedalaman 0: 0.871  (n=1869)
+      kedalaman 1: 0.858  (n=23)
+      kedalaman 2: 0.682  (n=2669)
+      kedalaman 3: 0.620  (n=82)
+      kedalaman 4: 0.518  (n=65)
+      kedalaman 5: 0.355  (n=35)
+      kedalaman 6: 0.458  (n=6)
+      kedalaman 7: 0.460  (n=4)
+    Jarak rata-rata dalam keluarga : 0.673
+    Jarak rata-rata antar keluarga : 0.871
+    Kecocokan tetangga terdekat (matriks jarak asli):
+      level 1:  87.8%  dari 98 bahasa
+      level 2:  92.5%  dari 93 bahasa
+      level 3:  65.9%  dari 88 bahasa
+      level 4:  56.8%  dari 74 bahasa
+    Contoh yang meleset pada level 3 (bahasa -> tetangga terdekat):
+      Gayo                         -> Standard Indonesian          (jarak 0.469, kedalaman bersama 2)
+      Nias                         -> Mandar                       (jarak 0.512, kedalaman bersama 2)
+      Mentawai                     -> Minangkabau                  (jarak 0.566, kedalaman bersama 2)
+      Enggano                      -> Ende                         (jarak 0.711, kedalaman bersama 2)
+      Madurese                     -> Standard Indonesian          (jarak 0.525, kedalaman bersama 2)
+      Balinese                     -> Banjar                       (jarak 0.526, kedalaman bersama 2)
+      Sasak                        -> Standard Indonesian          (jarak 0.430, kedalaman bersama 2)
+      Jangkang                     -> Standard Indonesian          (jarak 0.496, kedalaman bersama 2)
+      Ot Danum                     -> Toraja-Sa'dan                (jarak 0.487, kedalaman bersama 2)
+      Ma'anyan                     -> Musi                         (jarak 0.470, kedalaman bersama 2)
+      Kayan River Kayan            -> Ma'anyan                     (jarak 0.555, kedalaman bersama 2)
+      Pamona                       -> Toraja-Sa'dan                (jarak 0.408, kedalaman bersama 2)
+    Spearman (jarak geografis vs jarak leksikal): 0.257
+
+[6] Menyimpan hasil ke folder output/ ...

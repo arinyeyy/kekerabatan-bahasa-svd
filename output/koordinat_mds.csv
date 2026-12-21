@@ -1,0 +1,99 @@
+ID,Label,Region,Family,classification_glottolog,Latitude,Longitude,Dim1,Dim2,Jumlah_konsep
+ACEH,Acehnese,Sumatra,Austronesian,"Austronesian,Malayo-Polynesian,Malayo-Chamic,Aceh-Chamic",5.5,95.5,-0.012891490820578359,0.2644641426012145,37
+GAYO,Gayo,Sumatra,Austronesian,"Austronesian,Malayo-Polynesian,Sumatran",4.5,97.5,-0.18177226070182473,0.0519578917985867,34
+KARO_BATAK,Batak Karo,Sumatra,Austronesian,"Austronesian,Malayo-Polynesian,Sumatran,Batakic,NorthernBatak",3.25,98.25,-0.20423442309552547,0.09959954454997912,34
+TOBA_BATAK,Batak Toba,Sumatra,Austronesian,"Austronesian,Malayo-Polynesian,Sumatran,Batakic,Central-SouthernBatak,SouthernBatak",2.5,99.0,-0.1434905560539493,0.02081900849203671,33
+NIAS_SOUTHERN,Nias,Sumatra,Austronesian,"Austronesian,Malayo-Polynesian,Sumatran,CentralBarrierIslands",1.0,97.75,-0.11025944001096885,-0.16142605144451802,39
+SIMALUR,Simeulue,Sumatra,Austronesian,"Austronesian,Malayo-Polynesian,Sumatran",2.5,96.25,-0.07002113779505098,-0.032983956269338185,40
+MENTAWAI,Mentawai,Sumatra,Austronesian,"Austronesian,Malayo-Polynesian,Sumatran",-1.5,99.0,-0.04254381184022911,0.06287183193857235,28
+MINANGKABAU,Minangkabau,Sumatra,Austronesian,"Austronesian,Malayo-Polynesian,Malayo-Chamic,Malayic,NuclearMalayic,NorthernSumatraMalay,Kerinci-Minangkabau,Minangkabauic",-1.0,101.0,-0.22204863065148397,0.15942802325200126,33
+KERINCI_2,Kerinci,Sumatra,Austronesian,"Austronesian,Malayo-Polynesian,Malayo-Chamic,Malayic,NuclearMalayic,NorthernSumatraMalay,Kerinci-Minangkabau",-1.75,101.25,-0.10372358562939851,0.25761650170121037,38
+JAMBI_MALAY,Jambi Malay,Sumatra,Austronesian,"Austronesian,Malayo-Polynesian,Malayo-Chamic,Malayic,NuclearMalayic,NorthernSumatraMalay",-1.67,103.0,-0.25191273717152385,0.17018424747934735,39
+MUSI,Musi,Sumatra,Austronesian,"Austronesian,Malayo-Polynesian,Malayo-Chamic,Malayic,NuclearMalayic,CentralSumatranMalay,Music",-2.93,103.94,-0.23689497628132605,0.17306331827807245,38
+REJANG,Rejang,Sumatra,Austronesian,"Austronesian,Malayo-Polynesian",-3.42,102.5,-0.08238896883397563,0.24353392016820735,34
+ENGGANO,Enggano,Sumatra,Austronesian,"Austronesian,Malayo-Polynesian,Sumatran",-5.42,102.25,0.22567485906398635,-0.0831115091661165,39
+LAMPUNG,Lampung Api,Sumatra,Austronesian,"Austronesian,Malayo-Polynesian,Lampungic,Pesisir",-5.0,105.0,-0.06115304582159193,0.13914652980256556,34
+KOMERING,Komering,Sumatra,Austronesian,"Austronesian,Malayo-Polynesian,Lampungic,Pesisir",-4.0,105.0,-0.1390584436504914,0.002055395305672117,33
+INDONESIAN,Standard Indonesian,Jawa-Bali-NTB,Austronesian,"Austronesian,Malayo-Polynesian,Malayo-Chamic,Malayic,NuclearMalayic,StandardMalay-Indonesian",0.0,106.0,-0.2501281679577669,0.13680809328138505,39
+SUNDANESE,Sundanese,Jawa-Bali-NTB,Austronesian,"Austronesian,Malayo-Polynesian",-7.0,107.0,-0.16530717353132485,0.10493563804737926,36
+YOGYAKARTA,Javanese,Jawa-Bali-NTB,Austronesian,"Austronesian,Malayo-Polynesian,Javanesic,ModernJavanese,GlobalJavanese",-7.81,110.37,-0.08450304497824086,0.13257668905051434,38
+TENGGER_NGADAS,Tengger,Jawa-Bali-NTB,Austronesian,"Austronesian,Malayo-Polynesian,Javanesic,ModernJavanese",-7.92,112.5,-0.04252843228473052,0.16277602027725246,38
+MADURESE,Madurese,Jawa-Bali-NTB,Austronesian,"Austronesian,Malayo-Polynesian,Maduresic",-7.0,113.5,-0.0736405044531569,0.2109061234727627,33
+BALI,Balinese,Jawa-Bali-NTB,Austronesian,"Austronesian,Malayo-Polynesian,Bali-Sasak-Sumbawa",-8.33,115.25,-0.1301774942036667,0.11847812746583153,34
+SASAK,Sasak,Jawa-Bali-NTB,Austronesian,"Austronesian,Malayo-Polynesian,Bali-Sasak-Sumbawa,Sasak-Sumbawa",-8.67,116.5,-0.2121313788198911,0.0842895398508317,34
+SUMBAWA,Sumbawa,Jawa-Bali-NTB,Austronesian,"Austronesian,Malayo-Polynesian,Bali-Sasak-Sumbawa,Sasak-Sumbawa",-8.58,117.5,-0.1612531567240553,0.015755133811825615,33
+BANJARESE_MALAY,Banjar,Kalimantan,Austronesian,"Austronesian,Malayo-Polynesian,Malayo-Chamic,Malayic,NuclearMalayic,EastBorneoMalay,Banjar-Berau-BruneiMalay,Banjar-BukitMalay",-1.0,116.5,-0.2720096752713228,0.10716910478011944,33
+MALAY_TENGGARONG_KUTAI,Tenggarong Kutai Malay,Kalimantan,Austronesian,"Austronesian,Malayo-Polynesian,Malayo-Chamic,Malayic,NuclearMalayic,GreaterRiau-Johoric",0.71,117.64,-0.24364138722257248,0.1596777915337573,33
+SALAKO_BADAMEA,Kendayan-Belangin,Kalimantan,Austronesian,"Austronesian,Malayo-Polynesian,Malayo-Chamic,Malayic,WesternMalayicDayak",0.92,109.42,-0.20306310636326447,0.12047961752556102,39
+MUALANG,Mualang,Kalimantan,Austronesian,"Austronesian,Malayo-Polynesian,Malayo-Chamic,Malayic,Ibanic,Iban-Mualang-Seberuang",0.5,111.0,-0.24883934600706575,0.151328041888013,38
+JANGKANG,Jangkang,Kalimantan,Austronesian,"Austronesian,Malayo-Polynesian,LandDayak,Bidayuh-SouthernLandDayak,SouthernLandDayak",0.29,110.64,-0.050907919680106654,0.16775927235087323,38
+KAPUAS_KAHAYAN,Ngaju,Kalimantan,Austronesian,"Austronesian,Malayo-Polynesian,Basap-GreaterBarito,GreaterBaritolinkage,SouthWestGreaterBarito",-1.83,114.5,-0.1432078972713491,0.20658746339860787,38
+KADORIH,Ot Danum,Kalimantan,Austronesian,"Austronesian,Malayo-Polynesian,Basap-GreaterBarito,GreaterBaritolinkage,NorthWestGreaterBarito",-0.5,113.0,-0.14045455146953656,0.06920216679697536,34
+SAMIHIM,Ma'anyan,Kalimantan,Austronesian,"Austronesian,Malayo-Polynesian,Basap-GreaterBarito,GreaterBaritolinkage,SoutheastBarito,Maanyan-Paku",-2.08,115.08,-0.19388651525342268,0.15778651918249137,37
+LAWANGAN,Lawangan,Kalimantan,Austronesian,"Austronesian,Malayo-Polynesian,Basap-GreaterBarito,GreaterBaritolinkage,NorthEastGreaterBarito",-2.0,116.0,-0.1187735414866875,0.2066791401041697,38
+TUNJUNG,Tunjung,Kalimantan,Austronesian,"Austronesian,Malayo-Polynesian,Basap-GreaterBarito,GreaterBaritolinkage,Barito-Mahakam",-1.0,115.83,-0.04884706223389931,0.2305036828772183,35
+KAYAN_KAYAN_RIVER,Kayan River Kayan,Kalimantan,Austronesian,"Austronesian,Malayo-Polynesian,NorthBorneoMalayo-Polynesian,Kayan-Murik-Modang,Kayan-Murik,Kayanic",1.78,115.82,-0.08367517843246083,0.1741490648348437,38
+BUGINESE,Buginese,Sulawesi,Austronesian,"Austronesian,Malayo-Polynesian,GreaterSouthSulawesi,SouthSulawesi,Tamanic-Bugis,Bugis",-4.0,120.0,-0.19003367604867946,-0.07846950076632746,37
+MAKASAR,Makasar,Sulawesi,Austronesian,"Austronesian,Malayo-Polynesian,GreaterSouthSulawesi,SouthSulawesi,Makassaric,NuclearMakassaric",-5.42,119.6,-0.17505560081474048,-0.0027216995983891305,34
+MANDAR,Mandar,Sulawesi,Austronesian,"Austronesian,Malayo-Polynesian,GreaterSouthSulawesi,SouthSulawesi,NorthernSouthSulawesi",-3.42,119.08,-0.2119486524750585,-0.1256565319915326,32
+SADAN,Toraja-Sa'dan,Sulawesi,Austronesian,"Austronesian,Malayo-Polynesian,GreaterSouthSulawesi,SouthSulawesi,NorthernSouthSulawesi,Toraja-Duri,Torajic",-3.0,119.75,-0.21779562891290144,-0.0935918670750953,36
+KAILI_UNDE,Unde Kaili,Sulawesi,Austronesian,"Austronesian,Malayo-Polynesian,Celebic,Kaili-Wolio,NorthernKaili-Wolio,GreaterKaili,CommonKaili",-0.85,119.67,-0.12622570007489944,-0.09211534344549303,40
+BAREE,Pamona,Sulawesi,Austronesian,"Austronesian,Malayo-Polynesian,Celebic,Kaili-Wolio,NorthernKaili-Wolio,Pamona-Tombelala",-1.75,120.83,-0.1280913438985931,-0.1560330434339842,34
+TOLAKI_ASERA,Tolaki,Sulawesi,Austronesian,"Austronesian,Malayo-Polynesian,Celebic,GreaterEasternCelebic,EasternCelebic,SoutheasternCelebic,Bungku-Tolaki,WesternBungku-Tolaki,WestCoastBungku-Tolaki",-4.0,122.0,-0.06772176034450347,-0.13987702904448857,40
+MUNA,Muna,Sulawesi,Austronesian,"Austronesian,Malayo-Polynesian,Celebic,GreaterEasternCelebic,EasternCelebic,SoutheasternCelebic,Muna-Buton,NuclearMuna-Buton,Munan,Munic,WesternMunic",-5.0,122.42,0.0447820045440329,-0.1529111801020536,39
+WOLIO,Wolio,Sulawesi,Austronesian,"Austronesian,Malayo-Polynesian,Celebic,Kaili-Wolio,SouthernKaili-Wolio,IslandKaili-Wolio,Wolio-Kamaru",-5.5,122.75,-0.08384982613919895,-0.17694797282542188,33
+TUKANG_BESI_NORTHERN,Tukang Besi North,Sulawesi,Austronesian,"Austronesian,Malayo-Polynesian,Celebic,GreaterEasternCelebic,EasternCelebic,SoutheasternCelebic,Muna-Buton,Tukangbesi-Bonerate,TukangBesi",-5.5,123.5,-0.12000714131914414,-0.1947397893751976,40
+GORONTALO,Gorontalo,Sulawesi,Austronesian,"Austronesian,Malayo-Polynesian,GreaterCentralPhilippine,Gorontalo-Mongondow,Gorontalic",0.5,122.0,-0.022552993969600633,-0.015003501923917072,34
+MONGONDOW,Mongondow,Sulawesi,Austronesian,"Austronesian,Malayo-Polynesian,GreaterCentralPhilippine,Gorontalo-Mongondow,Mongondowic",0.67,124.0,-0.13004024103408132,0.027810533911085622,34
+TONTEMBOAN,Tontemboan,Sulawesi,Austronesian,"Austronesian,Malayo-Polynesian,Sangiric-Minahasan,Minahasan,NorthMinahasan",1.08,124.5,-0.17711979472470443,-0.12084634471966801,32
+TOMBULU,Tombulu,Sulawesi,Austronesian,"Austronesian,Malayo-Polynesian,Sangiric-Minahasan,Minahasan,NorthMinahasan,NortheastMinahasan",1.42,124.75,-0.16858627447337077,-0.07509171861871079,33
+SANGIR,Sangir,Sulawesi,Austronesian,"Austronesian,Malayo-Polynesian,Sangiric-Minahasan,Sangiric,NorthernSangiric,Sangil-Sangir",3.5,125.5,-0.16406707893250513,-0.028385993062213344,36
+INDONESIAN_BAJAU,Indonesian Bajau,Sulawesi,Austronesian,"Austronesian,Malayo-Polynesian,Basap-GreaterBarito,GreaterBaritolinkage,Sama-Bajaw,Sulu-Borneo,BorneoCoastBajaw",-4.33,123.0,-0.1848127320609526,0.02736725270794595,34
+BIMA,Bima,Nusa Tenggara,Austronesian,"Austronesian,Malayo-Polynesian,Bima-Lembata",-8.5,118.67,-0.02147639614321064,-0.20644894629985452,34
+MANGGARAI,Manggarai,Nusa Tenggara,Austronesian,"Austronesian,Malayo-Polynesian,Bima-Lembata,Flores-Sumba-Hawu,FloresBarat,Manggaraiic,ManggaraiKhusus",-8.67,120.33,-0.14752078872649182,-0.17285549570116687,35
+NGADHA,Ngad'a,Nusa Tenggara,Austronesian,"Austronesian,Malayo-Polynesian,Bima-Lembata,Flores-Sumba-Hawu,FloresBarat,CentralFlores-Paluqe,CentralFlores,Ngada",-8.83,121.0,-0.1035181412819537,-0.22987655430006323,35
+ENDE,Ende,Nusa Tenggara,Austronesian,"Austronesian,Malayo-Polynesian,Bima-Lembata,Flores-Sumba-Hawu,FloresBarat,CentralFlores-Paluqe,CentralFlores,EasternCentralFlores,Ende-Lio",-8.83,121.67,-0.062066006335022454,-0.21517305273480244,31
+SIKA,Sika,Nusa Tenggara,Austronesian,"Austronesian,Malayo-Polynesian,Bima-Lembata,Flores-Lembata",-8.7,122.25,-0.1122991187866196,-0.2139753850304854,33
+LAMAHOLOT_ILE_MANDIRI,Lamaholot,Nusa Tenggara,Austronesian,"Austronesian,Malayo-Polynesian,Bima-Lembata,Flores-Lembata,LamaholotBarat,FloresLamaholot",-8.25,122.75,-0.003683376366267834,-0.11116789814361128,35
+KEDANG,Kedang,Nusa Tenggara,Austronesian,"Austronesian,Malayo-Polynesian,Bima-Lembata,Flores-Lembata",-8.25,123.75,0.027822797595058357,-0.0986896978829788,31
+KAMBERA,Kambera,Nusa Tenggara,Austronesian,"Austronesian,Malayo-Polynesian,Bima-Lembata,Flores-Sumba-Hawu,Sumba-Hawu,Sumba,Central-EastSumbanese",-9.83,120.5,-0.0367762222163699,-0.21075967754699768,34
+GAURA_NGGAURA,Kodi,Nusa Tenggara,Austronesian,"Austronesian,Malayo-Polynesian,Bima-Lembata,Flores-Sumba-Hawu,Sumba-Hawu,Sumba,Kodi-Gaura",-9.58,119.08,-0.034765299392711065,-0.22406462778640665,34
+SAVU,Hawu,Nusa Tenggara,Austronesian,"Austronesian,Malayo-Polynesian,Bima-Lembata,Flores-Sumba-Hawu,Sumba-Hawu,Hawu-Dhao",-11.5,121.9,0.03631081945725608,-0.1952360175413636,34
+DHAO,Dhao,Nusa Tenggara,Austronesian,"Austronesian,Malayo-Polynesian,Bima-Lembata,Flores-Sumba-Hawu,Sumba-Hawu,Hawu-Dhao",-10.83,122.67,0.02714788553771931,-0.20119996393162318,37
+UAB_METO,Uab Meto,Nusa Tenggara,Austronesian,"Austronesian,Malayo-Polynesian,Timor-Babar,Rote-Meto,WestRote,Dengka-Meto,Meto,CentralMeto",-9.4,124.3,-0.010402508137571511,-0.21409530955413816,37
+KLON,Klon,Nusa Tenggara,Timor-Alor-Pantar,"Timor-Alor-Pantar,Alor-Pantar,NuclearAlor-Pantar,WestAlor-Straits-Pantar",-8.42,124.42,0.26523729805761204,0.12175595738556921,39
+ABUI,Abui,Nusa Tenggara,Timor-Alor-Pantar,"Timor-Alor-Pantar,Alor-Pantar,NuclearAlor-Pantar,CentralAlor,Abuic",-8.25,124.58,0.2700999866689648,0.1214403165537668,37
+BUNAQ,Bunak,Nusa Tenggara,Timor-Alor-Pantar,Timor-Alor-Pantar,-9.17,125.33,0.3374205901477637,0.056212456911747324,38
+BURU_MASARETE,Buru (Indonesia),Maluku,Austronesian,"Austronesian,Malayo-Polynesian,WestCentralMaluku,Sula-Buru,Buruic",-3.5,126.5,0.04831894869297431,-0.1331376417404692,40
+SULA,Sula,Maluku,Austronesian,"Austronesian,Malayo-Polynesian,WestCentralMaluku,Sula-Buru",-2.3,125.96,0.06764637241052311,-0.15646493500045608,31
+ASILULU,Asilulu,Maluku,Austronesian,"Austronesian,Malayo-Polynesian,Nunusaku,PiruBay,WestPiruBay",-3.67,128.0,-0.01145290892308228,-0.18629045279617965,32
+SAPARUA_OUW,Saparua,Maluku,Austronesian,"Austronesian,Malayo-Polynesian,Nunusaku,PiruBay,EastPiruBay,Solehua,SeramStraits,Uliase,Hatuhaha,Saparuan,Saparua-Latu",-3.5,127.92,0.04270204201996912,-0.1550002743160615,37
+TULEHU,Tulehu,Maluku,Austronesian,"Austronesian,Malayo-Polynesian,Nunusaku,PiruBay,EastPiruBay,Solehua,SeramStraits,Ambonic,NortheastAmbon",-3.5,128.3,-0.05707328352946648,-0.2293299130537296,33
+ALUNE,Alune,Maluku,Austronesian,"Austronesian,Malayo-Polynesian,Nunusaku,ThreeRivers,Amalumute,NorthwestSeram,UlatInai",-3.0,128.3,-0.04658063779391258,-0.1945150434064087,34
+BOBOT,Bobot,Maluku,Austronesian,"Austronesian,Malayo-Polynesian,GreaterSeramLaut,EastSeram,EastRiversSeram",-3.42,130.17,0.05928448821841367,-0.082343702924712,33
+AMBON_MALEIS,Ambonese Malay,Maluku,Austronesian,"Austronesian,Malayo-Polynesian,Malayo-Chamic,Malayic,NuclearMalayic,VehicularMalay,EasternIndonesiaTradeMalay,AmbonicMalay",-3.83,128.17,-0.21175681615638584,0.14908509772723344,38
+KEI,Kei,Maluku,Austronesian,"Austronesian,Malayo-Polynesian,Tanimbar-Bomberai,NuclearTanimbar-Bomberai,Kei-Fordata",-5.83,132.92,0.04786384030926158,-0.1437673119391342,34
+YAMDENA,Yamdena,Maluku,Austronesian,"Austronesian,Malayo-Polynesian,Tanimbar-Bomberai,NuclearTanimbar-Bomberai,Yamdena-Onin",-7.5,131.5,-0.10622593992271812,-0.14182257923964317,32
+SELARU,Selaru,Maluku,Austronesian,"Austronesian,Malayo-Polynesian,Timor-Babar,SouthwestMaluku,SouthTanimbar",-8.2,131.0,-0.032408407103673556,-0.16588280448443038,32
+TERNATE,Ternate,Maluku,North Halmahera,"NorthHalmahera,NorthernNorthHalmahera,Ternatean",0.83,127.25,0.26557373938808615,-0.011951554173852727,39
+TIDORE,Tidore,Maluku,North Halmahera,"NorthHalmahera,NorthernNorthHalmahera,Ternatean",0.75,127.5,0.2332370377033977,-0.013480247863728768,38
+GALELA,Galela,Maluku,North Halmahera,"NorthHalmahera,NorthernNorthHalmahera,MainlandNorthHalmaheran,Galela-Loloda",2.42,128.33,0.23436711246449018,0.0030692145760467557,39
+BIAK,Biak,Papua,Austronesian,"Austronesian,Malayo-Polynesian,EasternMalayo-Polynesian,SouthHalmahera-WestNewGuinea,CenderawasihBay,Biakic,Biak-Roon",-1.17,136.05,0.13735881148203669,-0.06584233553239864,38
+WANDAMEN,Wandamen,Papua,Austronesian,"Austronesian,Malayo-Polynesian,EasternMalayo-Polynesian,SouthHalmahera-WestNewGuinea,CenderawasihBay,Yapen,Central-WesternYapen,Ansus-Ambai",-2.67,134.0,0.10053682210045646,-0.08350845398584034,34
+BUTLEH,Misool-Salawati Ma'ya,Papua,Austronesian,"Austronesian,Malayo-Polynesian,EasternMalayo-Polynesian,SouthHalmahera-WestNewGuinea,RajaAmpat-SouthHalmahera,Maya-Salawati-Matbat,Maya-Salawati,RajaAmpatMaya",-0.9,130.97,0.16523277077337784,-0.0007737255871598711,39
+LANI,Western Dani,Papua,Nuclear Trans New Guinea,"NuclearTransNewGuinea,Dani,CentralDani",-3.83,138.17,0.3411696034311892,0.023203595844810975,39
+DANI_UPPER_GRAND_VALLEY,Upper Grand Valley Dani,Papua,Nuclear Trans New Guinea,"NuclearTransNewGuinea,Dani,CentralDani,GrandValleyDani,Walakic",-3.94,138.9,0.3304976692664467,0.04291590993650496,36
+PASS_VALLEY_YALI,Pass Valley Yali,Papua,Nuclear Trans New Guinea,"NuclearTransNewGuinea,Dani,Ngalik-Nduga,Yalic",-3.75,139.25,0.37606080475222026,0.020238247107681896,37
+KAPAUKU,Ekari,Papua,Nuclear Trans New Guinea,"NuclearTransNewGuinea,PaniaiLakes,Mee-Wodani",-3.83,135.5,0.3139157560545625,0.03780153915823536,40
+MONI_4,Moni,Papua,Nuclear Trans New Guinea,"NuclearTransNewGuinea,PaniaiLakes",-3.67,137.0,0.30812935519148493,0.029771435704549116,29
+ASMAT_CENTRAL_2,Central Asmat,Papua,Nuclear Trans New Guinea,"NuclearTransNewGuinea,Asmat-Awyu-Ok,Asmat-Kamoro,Asmat,Central-YaosakorAsmat",-5.5,138.5,0.33283017126031855,0.05639775309238716,39
+KAMORO_2,Kamoro,Papua,Nuclear Trans New Guinea,"NuclearTransNewGuinea,Asmat-Awyu-Ok,Asmat-Kamoro",-4.33,136.0,0.3346289573282485,-0.011915617802579284,38
+SENTANI,Sentani,Papua,Sentanic,"Sentanic,NuclearSentanic,Sentani-Nafri",-2.58,140.58,0.34636199892787983,0.03327618541172454,36
+MARIND,Marind,Papua,Anim,"Anim,Marind-Boazi-Yaqai,Marindic",-7.83,140.17,0.3276999325748007,0.10151667063592462,38
+NINATIE_MUYU,North Muyu,Papua,Nuclear Trans New Guinea,"NuclearTransNewGuinea,Asmat-Awyu-Ok,Awyu-Ok,Ok-Oksapmin,Ok,LowlandOk,DivisionALowlandOk",-5.5,141.0,0.3076910320440711,0.12196029441847944,39
+MEYAH,Meyah,Papua,East Bird's Head,"EastBird'sHead,Meax",-1.17,133.5,0.3665773282626625,0.03094937268553234,39
+HATAM,Hatam,Papua,Hatam-Mansim,Hatam-Mansim,-1.0,134.0,0.27258929405934246,0.1004296660879109,40
+ABUN,Abun,Papua,Abun,Abun,-0.5,132.5,0.35478970246834496,0.07335795986045181,28
+TEHIT,Tehit,Papua,West Bird's Head,"WestBird'sHead,SouthWestBird'sHead",-1.5,132.0,0.3165036708174534,0.10612202962101344,26
+BAUZI,Bauzi,Papua,Geelvink Bay,GeelvinkBay,-2.5,137.5,0.345578267233149,0.08351364100431911,30
+AMBADAIRU,Yawa,Papua,Yawa-Saweru,Yawa-Saweru,-1.75,136.25,0.283641567733277,0.06869953692194097,29
