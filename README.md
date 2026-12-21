@@ -20,6 +20,6 @@ Wichmann, S., Holman, E. W., Brown, C. H., Dryer, M. S., & Ran, Q. (eds.). 2025.
 
 - `data_asli/` berisi data asli ASJP (languages, forms, parameters) tanpa perubahan.
 - `data/` berisi hasil filter untuk 98 bahasa dan 40 konsep yang dipakai,
-  dibuat dengan `nama_script_kamu.py`.
+  dibuat dengan `buat_subset.py`.
 
 Klasifikasi bahasa dari Glottolog (https://glottolog.org).
