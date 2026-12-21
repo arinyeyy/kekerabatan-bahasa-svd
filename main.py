@@ -5,11 +5,11 @@ import numpy as np
 import pandas as pd
 
 from src import config
-from src.data_loader import (asjp40_concepts, build_lexicon, find_cldf_dir, load_asjp, select_languages)
+from src.data_loader import asjp40_concepts, build_lexicon, find_cldf_dir, load_asjp, select_languages
 from src.distance import distance_matrix
 from src.mds import mds_svd, variance_summary, verify_with_eigh
-from src.validation import (depth_matrix, haversine_matrix, map_distortion, nearest_neighbor_agreement, parse_path, spearman, upper, within_between)
-from src.visualization import (plot_depth_vs_distance, plot_eigenvalues, plot_geo_vs_distance, plot_heatmap, plot_map)
+from src.validation import depth_matrix, haversine_matrix, map_distortion, nearest_neighbor_agreement, parse_path, spearman, upper, within_between
+from src.visualization import plot_depth_vs_distance, plot_eigenvalues, plot_geo_vs_distance, plot_heatmap, plot_map
 
 # Sederhanakan nama keluarga bahasa untuk warna plot
 def family_group(family):
